@@ -11,12 +11,12 @@ slmgr /ato
 slmgr /skms dlkms01.corp.hynix-dl.com
 slmgr /ato
 
-tnc dlkms.hynix-dl.com -port 1688
+tnc kms.hynix-dl.com -port 1688
 
 dlkms01.corp.hynix-dl.com
 dlkms02.corp.hynix-dl.com
 
-tnc dlkms.hynix-dl.com -port 1688
+tnc kms.hynix-dl.com -port 1688
 tnc dlkms01.corp.hynix-dl.com -port 1688
 tnc dlkms02.corp.hynix-dl.com -port 1688
 
